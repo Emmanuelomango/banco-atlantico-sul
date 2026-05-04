@@ -11,5 +11,5 @@ Um sistema bancário simples e funcional, feito totalmente no terminal com Pytho
 
 ## Como Executar
 1.  Certifique-se de ter o Python 3 instalado.
-2.  Clone o repositório ou baixe o arquivo `banco.py`.
-3.  Execute no terminal: `python banco.py`
+2.  Clone o repositório ou baixe o arquivo `banco_atlantico_sul.py`.
+3.  Execute no terminal: `python banco_atlantico_sul.py`
